@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Living Solutions | Luxury Real Estate</title>
+    <meta name="description"
+        content="Stackly Living Solutions - Luxury Meets Comfort. Elevate your lifestyle with our premium real estate properties.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FontAwesome for Icons (Optional, using CDN for now) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+                    </a>
+                </div>
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="404.html">About Us</a></li>
+                    <li><a href="404.html">Properties</a></li>
+                    <li><a href="404.html">Agencies</a></li>
+                    <li><a href="404.html">Pages</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact Us</a></li>
+                </ul>
+
+                <a href="404.html" class="btn btn-primary btn-add-listing">Add Listing <i
+                        class="fas fa-arrow-right"></i></a>
+
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+        <div class="menu-overlay" id="menu-overlay"></div>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-bg" style="background-image: url('images/hero-slide-1.webp');">
+                </div>
+                <div class="container slide-content">
+                    <h1>Discover Your <br> Flexible Living <br> House</h1>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="slide-bg" style="background-image: url('images/hero-slide-2.webp');">
+                </div>
+                <div class="container slide-content">
+                    <h1>Elevate Lifestyle <br> Luxury Meets <br> Comfort</h1>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="slide-bg" style="background-image: url('images/hero-slide-3.webp');">
+                </div>
+                <div class="container slide-content">
+                    <h1>Top notch <br> living space</h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <!-- Static Content -->
+        <div class="container hero-static-content">
+
+            <div class="hero-buttons">
+                <a href="404.html" class="btn btn-primary">Explore Properties <i class="fas fa-arrow-right"></i></a>
+                <a href="404.html" class="btn-video-play">
+                    <span class="play-icon"><i class="fas fa-play"></i></span>
+                    <span class="pulse"></span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <div class="control-line active" data-index="0"></div>
+            <div class="control-line" data-index="1"></div>
+            <div class="control-line" data-index="2"></div>
+        </div>
+        <!-- Stats Bar -->
+        <div class="stats-bar" id="stats">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3 data-target="850">0</h3>
+                    <p>Elegant Apartments</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-target="950">0</h3>
+                    <p>Luxury Houses</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-target="18000">0</h3>
+                    <p>Satisfied Guests</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-target="2000">0</h3>
+                    <p>Happy Owners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Services Section (Dark Theme) -->
+    <section class="section about-services" id="about">
+        <div class="watermark-text">ABOUT</div>
+        <div class="container">
+            <!-- Part A: Header -->
+            <div class="about-header">
+                <div class="about-intro">
+                    <h4>About Us</h4>
+                    <h2>We are a real estate firm with over 20 years of expertise, and our main goal is
+                        to provide
+                        amazing locations to our partners.</h2>
+                </div>
+                <div class="about-btn">
+                    <a href="404.html" class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Part B: Images & Badge -->
+            <div class="about-showcase">
+                <div class="about-image-grid">
+                    <div class="about-img-item">
+                        <img src="images/about-villa.webp" alt="Modern Villa">
+                    </div>
+                    <div class="about-img-item">
+                        <img src="images/about-geometric.webp" alt="Geometric House">
+                    </div>
+                </div>
+
+                <!-- Rotating Agent Badge -->
+                <div class="agent-badge-wrapper">
+                    <div class="agent-badge">
+                        <div class="badge-text-circle">
+                            <svg viewBox="0 0 100 100" width="100%" height="100%">
+                                <defs>
+                                    <path id="circlePath"
+                                        d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+                                </defs>
+                                <text>
+                                    <textPath xlink:href="#circlePath">REALAR LIVING SOLUTIONS • AGENT •
+                                    </textPath>
+                                </text>
+                            </svg>
+                        </div>
+                        <div class="badge-img">
+                            <img src="images/agent-badge.webp" alt="Agent">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part C: Who We Are Section -->
+            <div class="who-we-are-section">
+                <div class="who-we-are-container">
+                    <!-- Left Column -->
+                    <div class="who-content-left">
+                        <span class="sub-title">✦ WHO WE ARE</span>
+                        <h2>The foremost privately held firm in global real estate investment</h2>
+
+                        <div class="experience-counter">
+                            <div class="exp-number">15<sup class="plus">+</sup></div>
+                            <div class="exp-text">Years Of Experience</div>
+                            <!-- Swirly decoration -->
+                            <svg class="swirly-arrow" width="80" height="80" viewBox="0 0 100 100">
+                                <path d="M10,80 Q30,10 60,30 T90,50" fill="none" stroke="#ccc" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Middle Column - Small Image -->
+                    <div class="who-img-small">
+                        <img src="images/hero-slide-1.webp" alt="Modern Villa">
+                    </div>
+
+                    <!-- Right Column - Large Image & Text -->
+                    <div class="who-content-right">
+                        <div class="who-img-large">
+                            <img src="images/spotlight-main.webp" alt="Skyscraper">
+                        </div>
+                        <p class="who-desc">Experience the pinnacle of luxury living with Stackly. Our curated portfolio
+                            of
+                            exclusive properties ensures you find not just a house, but a home that reflects your
+                            achievements and aspirations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxurious Properties Section -->
+    <section class="section luxury-section" id="projects">
+        <div class="container luxury-container">
+            <!-- Left Column: Images -->
+            <div class="luxury-images">
+                <div class="luxury-img-wrapper">
+                    <div class="img-card top-img">
+                        <img src="images/home-img01.webp" alt="Modern House Design">
+                    </div>
+                    <div class="img-card bottom-img">
+                        <img src="images/home-img02.webp" alt="Luxury Living Room">
+                    </div>
+                    <!-- Floating Badge -->
+                    <div class="rating-badge">
+                        <div class="avatar-group">
+                            <img src="images/team-1.webp" alt="Client">
+                            <img src="images/team-2.webp" alt="Client">
+                            <img src="images/team-3.webp" alt="Client">
+                            <div class="avatar-count">69+</div>
+                        </div>
+                        <div class="badge-text">Top Rated around globe</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Content -->
+            <div class="luxury-content">
+                <span class="sub-title-orange">WORLDWIDE PROPERTIES</span>
+                <h2 class="main-heading-large">Welcome To Our Luxurious Properties, With All The Conveniences.</h2>
+                <p class="luxury-desc">Arcu ac tortor dignissim convallis aenean et tortor at. Ac turpis egestas sed
+                    tempus urna et. Quisque eu pellentesque erat, eget bibendum ipsum. Cras euismod massa sed lacus
+                    lacinia, quis porta libero consectetur. In pulvinar lobortis eros vitae dapibus. Vestibu</p>
+
+                <div class="features-grid-orange">
+                    <div class="feature-item">
+                        <div class="icon-box-orange"><i class="far fa-question-circle"></i></div>
+                        <div class="feature-text">
+                            <h4>Answer Questions</h4>
+                            <p>Phasellus ornare scelerisque eleifend donec pretium nec.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box-orange"><i class="fas fa-quote-right"></i></div>
+                        <div class="feature-text">
+                            <h4>Select a Quote</h4>
+                            <p>Morbi quis commodo odio aenean fames ac vel sed.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box-orange"><i class="fas fa-briefcase"></i></div>
+                        <div class="feature-text">
+                            <h4>Your Belongings</h4>
+                            <p>Neque sodales ut etiam sit amet nisl purus in mollis.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box-orange"><i class="fas fa-user-shield"></i></div>
+                        <div class="feature-text">
+                            <h4>Personal Liability</h4>
+                            <p>Vitae justo eget magna fermentum iaculis lobortis.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-row-luxury">
+                    <a href="404.html" class="btn btn-orange">Explore Properties</a>
+                    <div class="phone-cta">
+                        <div class="phone-icon-circle"><i class="fas fa-phone-alt"></i></div>
+                        <div class="phone-info">
+                            <span>Call Us Anytime</span>
+                            <strong>+00 123 456789</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties (Dark Theme) -->
+    <section class="section properties" id="properties">
+        <div class="watermark-listing">LISTING</div>
+        <div class="container relative-container">
+            <!-- Header -->
+            <div class="properties-header-flex">
+                <div class="prop-header-text">
+                    <h2>Featured Property</h2>
+                    <p>We are a real estate firm with over 20 years of expertise, and our main goal is
+                        to provide
+                        amazing locations to our partners and clients.</p>
+                </div>
+                <a href="404.html" class="btn btn-primary">All Properties <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Grid -->
+            <div class="properties-grid-new">
+                <!-- Card 1 -->
+                <div class="prop-card-dark">
+                    <div class="prop-img-top">
+                        <span class="badge-type">Resort</span>
+                        <span class="badge-id">ID-2056</span>
+                        <img src="images/prop-alpina.webp" alt="Alpina House">
+                    </div>
+                    <div class="prop-content-dark">
+                        <h3>Alpina House</h3>
+                        <p class="prop-sub">Rapidly mycardinate cross-platform intellectual capital
+                            model...</p>
+                        <div class="prop-price-row">
+                            <span class="price">$0.00</span>
+                            <div class="rating">
+                                <i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i
+                                    class="far fa-star"></i><i class="far fa-star"></i> 0.0
+                            </div>
+                        </div>
+                        <div class="prop-specs-row">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1500 Sqft</span>
+                        </div>
+                        <div class="prop-footer-row">
+                            <div class="author-circle">FR</div>
+                            <a href="404.html" class="btn-details-link">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="prop-card-dark">
+                    <div class="prop-img-top">
+                        <span class="badge-type">Apartment</span>
+                        <span class="badge-id">ID-2057</span>
+                        <img src="images/hero-slide-3.webp" alt="Apartments Auckland">
+                    </div>
+                    <div class="prop-content-dark">
+                        <h3>Apartments Auckland</h3>
+                        <p class="prop-sub">Rapidly mycardinate cross-platform intellectual capital
+                            model...</p>
+                        <div class="prop-price-row">
+                            <span class="price">$0.00</span>
+                            <div class="rating active">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i> 5.0
+                            </div>
+                        </div>
+                        <div class="prop-specs-row">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1560 Sqft</span>
+                        </div>
+                        <div class="prop-footer-row">
+                            <div class="author-circle">FR</div>
+                            <a href="404.html" class="btn-details-link">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="prop-card-dark">
+                    <div class="prop-img-top">
+                        <span class="badge-type">Resort</span>
+                        <span class="badge-id">ID-2058</span>
+                        <img src="images/prop-toronto.webp" alt="Toronto Townhouse">
+                    </div>
+                    <div class="prop-content-dark">
+                        <h3>Toronto Townhouse</h3>
+                        <p class="prop-sub">Rapidly mycardinate cross-platform intellectual capital
+                            model...</p>
+                        <div class="prop-price-row">
+                            <span class="price">$0.00</span>
+                            <div class="rating active">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="far fa-star"></i><i class="far fa-star"></i> 3.0
+                            </div>
+                        </div>
+                        <div class="prop-specs-row">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1200 Sqft</span>
+                        </div>
+                        <div class="prop-footer-row">
+                            <div class="author-circle">FR</div>
+                            <a href="404.html" class="btn-details-link">Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Family Testimonial Section -->
+    <section class="family-testimonial">
+        <div class="container family-container">
+            <!-- Left Content -->
+            <div class="family-content">
+                <div class="quote-icon-large">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <p class="family-quote">"Finding our dream home with Stackly was an absolute pleasure. Their team
+                    understood our needs perfectly and guided us through every step with professionalism and care. We
+                    couldn't be happier!"</p>
+                <div class="client-name">James Carter, <span class="client-role">Client</span></div>
+
+                <!-- Stats Grid -->
+                <div class="family-stats">
+                    <div class="stat-item">
+                        <div class="stat-num">58<sup class="plus">+</sup></div>
+                        <div class="stat-desc">Years of Experience</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-num">99%</div>
+                        <div class="stat-desc">Close Rate</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-num">80K</div>
+                        <div class="stat-desc">Happy Customers</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="family-image">
+                <img src="images/pic6.webp" alt="Happy Family">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="split-section">
+        <div class="image-col"></div>
+
+        <div class="content-col">
+            <div class="sub-heading">+ WHY CHOOSE US</div>
+            <h2 class="main-heading">Premium Amenities Crafted For Modern Living</h2>
+            <p class="description">
+                "We design impactful built environments in fields ranging from energy and healthcare to entertainment
+                and data centers, striving to elevate your project beyond expectations."
+            </p>
+
+            <ul class="feature-list">
+                <li>
+                    <span class="check-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg>
+                    </span>
+                    At vero eos et accusamus et iusto odio.
+                </li>
+                <li>
+                    <span class="check-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg>
+                    </span>
+                    Sed ut perspiciatis unde omnis iste natus sit.
+                </li>
+                <li>
+                    <span class="check-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg>
+                    </span>
+                    Established fact that a reader will be distracted.
+                </li>
+            </ul>
+
+            <a href="404.html" class="read-more-btn">
+                <span class="btn-icon-circle">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z" />
+                    </svg>
+                </span>
+                Read More
+            </a>
+        </div>
+    </section>
+
+    <!-- Modern Apartment Spotlight -->
+    <section class="section spotlight">
+        <div class="container spotlight-content">
+            <div class="spotlight-img">
+                <img src="images/spotlight-main.webp" alt="Modern Apartment">
+            </div>
+            <div class="spotlight-text">
+                <h2>Take A Look At Our Modern Apartment</h2>
+                <p>Experience the pinnacle of urban living in our exclusively designed apartments.
+                    Featuring
+                    state-of-the-art amenities and breathtaking views.</p>
+
+                <div class="team-row">
+                    <div class="team-member" title="Sara Prova">
+                        <img src="images/team-1.webp" alt="Sara Prova">
+                    </div>
+                    <div class="team-member" title="Janny Mari">
+                        <img src="images/team-2.webp" alt="Janny Mari">
+                    </div>
+                    <div class="team-member" title="Michel Smith">
+                        <img src="images/team-3.webp" alt="Michel Smith">
+                    </div>
+                </div>
+
+                <a href="404.html" class="btn btn-primary">Request A Visit <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section class="section testimonials-slider" id="testimonials">
+        <div class="container">
+            <!-- Header -->
+            <div class="testi-header">
+                <h4 class="testi-sub"><span class="decorative-plus">+</span> Hear from Customer</h4>
+                <h2 class="testi-main">Hear What Others Say About Partnering With Us</h2>
+            </div>
+
+            <!-- Swiper Slider -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="client-info-left">
+                                <img src="images/team-1.webp" alt="Joan Cooper" class="client-img">
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="client-content-right">
+                                <p class="client-quote">"I cannot say enough good things about the team at Softeck. They
+                                    took our vision and turned it into a stunning website."</p>
+                                <div class="client-details">
+                                    <h4>Joan Cooper</h4>
+                                    <p>Clients of Company</p>
+                                </div>
+                            </div>
+                            <!-- Signature Accent -->
+                            <div class="signature-accent">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="client-info-left">
+                                <img src="images/testimonial-2.webp" alt="David Smith" class="client-img">
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="client-content-right">
+                                <p class="client-quote">"I cannot say enough good things about the team at Softeck. They
+                                    took our vision and turned it into a stunning website."</p>
+                                <div class="client-details">
+                                    <h4>David Smith</h4>
+                                    <p>Designer</p>
+                                </div>
+                            </div>
+                            <!-- Signature Accent -->
+                            <div class="signature-accent">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="client-info-left">
+                                <img src="images/team-2.webp" alt="Tina Brown" class="client-img">
+                                <div class="star-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="client-content-right">
+                                <p class="client-quote">"I cannot say enough good things about the team at Softeck. They
+                                    took our vision and turned it into a stunning website."</p>
+                                <div class="client-details">
+                                    <h4>Tina Brown</h4>
+                                    <p>Designer</p>
+                                </div>
+                            </div>
+                            <!-- Signature Accent -->
+                            <div class="signature-accent">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-choose-us" id="why-choose-us">
+        <div class="container">
+            <div class="section-header center">
+                <h2 style="color: var(--white); margin-bottom: 50px;">Why Choose Us</h2>
+            </div>
+            <div class="why-choose-grid">
+                <!-- Item 1 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>WIDE RANGE OF PROPERTIES</h3>
+                        <p>With a robust selection of popular properties on hand, as well as leading properties from
+                            real
+                            estate experts.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>FINANCING MADE EASY</h3>
+                        <p>10 new offers every day. 350 offers on site, trusted by a community of thousands of users.
+                        </p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>TRUSTED BY THOUSANDS</h3>
+                        <p>10 new offers every day. 350 offers on site, trusted by a community of thousands of users.
+                        </p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>GET IMPORTANT NOTIFICATIONS</h3>
+                        <p>Receive advices, listings, and neighborhood information.</p>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>TRANSPARENCY</h3>
+                        <p>You and your landlord always see the same info, and you will get all important information
+                            directly to your post office</p>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="choose-item">
+                    <div class="choose-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="choose-content">
+                        <h3>NEAR BY ME</h3>
+                        <p>Search near top-rated schools and explore neighborhoods.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <a href="index.html">
+                            <img src="images/logo.webp" alt="Stackly Logo" class="logo-img">
+                        </a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                        <a href="404.html"><i class="fab fa-twitter"></i></a>
+                        <a href="404.html"><i class="fab fa-instagram"></i></a>
+                        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Get In Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 8819 Ohio St. South Gate, California 90280
+                    </p>
+                    <p><i class="fas fa-envelope"></i> email@stacklyestates.com</p>
+                    <p><i class="fas fa-phone"></i> +1 386-688-3295</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Useful Link</h3>
+                    <ul class="footer-links">
+                        <li><a href="404.html">All Properties</a></li>
+                        <li><a href="404.html">Authors</a></li>
+                        <li><a href="404.html">Team</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="404.html">All Properties</a></li>
+                        <li><a href="404.html">Authors</a></li>
+                        <li><a href="404.html">Team</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Newsletter to Get Updated</h3>
+                    <form class="newsletter-form" action="404.html">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2024 Stackly</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/gsap-animations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
